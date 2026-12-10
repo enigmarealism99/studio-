@@ -1,5 +1,5 @@
 // Sonic Lore Studio — Service Worker v1
-const CACHE_NAME = 'sonic-lore-v1';
+const CACHE_NAME = 'sonic-lore-v13';
 const ASSETS = [
   '/',
   '/index.html',
